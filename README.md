@@ -31,6 +31,7 @@ This will pull:
 - `device/google/trogdor` (Device tree & packaging tools)
 - `kernel/google/trogdor` (Linux 6.12 Android Common Kernel)
 - `vendor/google/trogdor` (Firmware blobs and prebuilts)
+- `packages/apps/InstallAndroid` (Internal storage installer app)
 
 ---
 

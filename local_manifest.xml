@@ -12,4 +12,7 @@
 
 	<!-- Vendor blobs and prebuilts -->
 	<project name="YAJATapps/android_vendor_google_trogdor" path="vendor/google/trogdor" remote="github" revision="lineage-23.2"/>
+
+	<!-- Internal Storage Installer App -->
+	<project name="YAJATapps/InstallAndroid" path="packages/apps/InstallAndroid" remote="github" revision="lineage-23.2"/>
 </manifest>
