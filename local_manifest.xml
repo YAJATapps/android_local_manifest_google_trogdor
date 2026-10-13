@@ -5,14 +5,14 @@
 	<remote name="github_ssh" fetch="ssh://git@github.com"/>
 
 	<!-- Device tree -->
-	<project name="YAJATapps/android_device_google_trogdor" path="device/google/trogdor" remote="github" revision="lineage-23.2"/>
+	<project name="YAJATapps/android_device_google_trogdor" path="device/google/trogdor" remote="github" revision="lineage-24"/>
 
 	<!-- Kernel source -->
 	<project name="YAJATapps/android_kernel_google_trogdor" path="kernel/google/trogdor" remote="github" revision="android16-6.12-lts"/>
 
 	<!-- Vendor blobs and prebuilts -->
-	<project name="YAJATapps/android_vendor_google_trogdor" path="vendor/google/trogdor" remote="github" revision="lineage-23.2"/>
+	<project name="YAJATapps/android_vendor_google_trogdor" path="vendor/google/trogdor" remote="github" revision="lineage-24"/>
 
 	<!-- Internal Storage Installer App -->
-	<project name="YAJATapps/InstallAndroid" path="packages/apps/InstallAndroid" remote="github" revision="lineage-23.2"/>
+	<project name="YAJATapps/InstallAndroid" path="packages/apps/InstallAndroid" remote="github" revision="lineage-24"/>
 </manifest>
