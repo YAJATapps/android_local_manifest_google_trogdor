@@ -10,6 +10,10 @@
 	<!-- Kernel source -->
 	<project name="YAJATapps/android_kernel_google_trogdor" path="kernel/google/trogdor" remote="github" revision="android16-6.12-lts"/>
 
+	<!-- libcamera -->
+	<remove-project name="platform/external/libcamera"/>
+	<project name="YAJATapps/android_external_libcamera" path="external/libcamera" remote="github" revision="android-17.0"/>
+
 	<!-- Vendor blobs and prebuilts -->
 	<project name="YAJATapps/android_vendor_google_trogdor" path="vendor/google/trogdor" remote="github" revision="lineage-24"/>
 
