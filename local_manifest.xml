@@ -8,7 +8,7 @@
 	<project name="YAJATapps/android_device_google_trogdor" path="device/google/trogdor" remote="github" revision="lineage-24"/>
 
 	<!-- Kernel source -->
-	<project name="YAJATapps/android_kernel_google_trogdor" path="kernel/google/trogdor" remote="github" revision="android17-6.18-lts"/>
+	<project name="YAJATapps/android_kernel_google_trogdor" path="kernel/google/trogdor" remote="github" revision="android17-6.18"/>
 
 	<!-- libcamera -->
 	<remove-project name="platform/external/libcamera"/>
